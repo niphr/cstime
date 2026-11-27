@@ -1,5 +1,17 @@
 # Changelog
 
+## Version 2026.11.27
+
+- Each function that the CI lint gate flagged now ends in an explicit
+  [`return()`](https://rdrr.io/r/base/function.html). No return value or
+  visibility changes.
+- The internal
+  [`keep_sundays()`](https://niphr.github.io/cstime/reference/keep_sundays.md)
+  helpers use [`seq_along()`](https://rdrr.io/r/base/seq.html) and
+  [`seq_len()`](https://rdrr.io/r/base/seq.html) in place of
+  `1:length()` and `1:.N`. An empty `dates` now returns a zero-length
+  factor. It stopped with a `data.table` error before.
+
 ## Version 2026.8.22
 
 - [`utils::globalVariables()`](https://rdrr.io/r/utils/globalVariables.html)

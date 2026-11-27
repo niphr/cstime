@@ -12,7 +12,7 @@ package suite.
 
 ``` r
 library(cstime)
-#> cstime 2026.8.22
+#> cstime 2026.11.27
 #> https://niphr.github.io/cstime/
 ```
 
