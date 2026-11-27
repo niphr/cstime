@@ -30,19 +30,19 @@ date_to_isoyear_c <- function(x = lubridate::today()) {
 #' @rdname date_to_isoyear_c
 #' @export
 date_to_isoyear_c.default <- function(x) {
-  rep(NA_character_, length(x))
+  return(rep(NA_character_, length(x)))
 }
 
 #' @rdname date_to_isoyear_c
 #' @export
 date_to_isoyear_c.character <- function(x = lubridate::today()) {
-  conversions_date_c_to[.(x)]$isoyear_c
+  return(conversions_date_c_to[.(x)]$isoyear_c)
 }
 
 #' @rdname date_to_isoyear_c
 #' @export
 date_to_isoyear_c.Date <- function(x = lubridate::today()) {
-  conversions_date_to[.(x)]$isoyear_c
+  return(conversions_date_to[.(x)]$isoyear_c)
 }
 
 #' Date to ISO year (numeric)
@@ -72,19 +72,19 @@ date_to_isoyear_n <- function(x = lubridate::today()) {
 #' @rdname date_to_isoyear_n
 #' @export
 date_to_isoyear_n.default <- function(x) {
-  rep(NA_integer_, length(x))
+  return(rep(NA_integer_, length(x)))
 }
 
 #' @rdname date_to_isoyear_n
 #' @export
 date_to_isoyear_n.character <- function(x = lubridate::today()) {
-  conversions_date_c_to[.(x)]$isoyear_n
+  return(conversions_date_c_to[.(x)]$isoyear_n)
 }
 
 #' @rdname date_to_isoyear_n
 #' @export
 date_to_isoyear_n.Date <- function(x = lubridate::today()) {
-  conversions_date_to[.(x)]$isoyear_n
+  return(conversions_date_to[.(x)]$isoyear_n)
 }
 
 #' Date to ISO week (character)
@@ -115,19 +115,19 @@ date_to_isoweek_c <- function(x = lubridate::today()) {
 #' @rdname date_to_isoweek_c
 #' @export
 date_to_isoweek_c.default <- function(x) {
-  rep(NA_character_, length(x))
+  return(rep(NA_character_, length(x)))
 }
 
 #' @rdname date_to_isoweek_c
 #' @export
 date_to_isoweek_c.character <- function(x = lubridate::today()) {
-  conversions_date_c_to[.(x)]$isoweek_c
+  return(conversions_date_c_to[.(x)]$isoweek_c)
 }
 
 #' @rdname date_to_isoweek_c
 #' @export
 date_to_isoweek_c.Date <- function(x = lubridate::today()) {
-  conversions_date_to[.(x)]$isoweek_c
+  return(conversions_date_to[.(x)]$isoweek_c)
 }
 
 #' Date to ISO week (numeric)
@@ -156,19 +156,19 @@ date_to_isoweek_n <- function(x = lubridate::today()) {
 #' @rdname date_to_isoweek_n
 #' @export
 date_to_isoweek_n.default <- function(x) {
-  rep(NA_integer_, length(x))
+  return(rep(NA_integer_, length(x)))
 }
 
 #' @rdname date_to_isoweek_n
 #' @export
 date_to_isoweek_n.character <- function(x = lubridate::today()) {
-  conversions_date_c_to[.(x)]$isoweek_n
+  return(conversions_date_c_to[.(x)]$isoweek_n)
 }
 
 #' @rdname date_to_isoweek_n
 #' @export
 date_to_isoweek_n.Date <- function(x = lubridate::today()) {
-  conversions_date_to[.(x)]$isoweek_n
+  return(conversions_date_to[.(x)]$isoweek_n)
 }
 
 #' Date to ISO yearweek (character)
@@ -200,19 +200,19 @@ date_to_isoyearweek_c <- function(x = lubridate::today()) {
 #' @rdname date_to_isoyearweek_c
 #' @export
 date_to_isoyearweek_c.default <- function(x) {
-  rep(NA_character_, length(x))
+  return(rep(NA_character_, length(x)))
 }
 
 #' @rdname date_to_isoyearweek_c
 #' @export
 date_to_isoyearweek_c.character <- function(x = lubridate::today()) {
-  conversions_date_c_to[.(x)]$isoyearweek_c
+  return(conversions_date_c_to[.(x)]$isoyearweek_c)
 }
 
 #' @rdname date_to_isoyearweek_c
 #' @export
 date_to_isoyearweek_c.Date <- function(x = lubridate::today()) {
-  conversions_date_to[.(x)]$isoyearweek_c
+  return(conversions_date_to[.(x)]$isoyearweek_c)
 }
 
 #' Date to ISO quarter (numeric)
@@ -245,19 +245,19 @@ date_to_isoquarter_n <- function(x = lubridate::today()) {
 #' @rdname date_to_isoquarter_n
 #' @export
 date_to_isoquarter_n.default <- function(x) {
-  rep(NA_integer_, length(x))
+  return(rep(NA_integer_, length(x)))
 }
 
 #' @rdname date_to_isoquarter_n
 #' @export
 date_to_isoquarter_n.character <- function(x = lubridate::today()) {
-  conversions_date_c_to[.(x)]$isoquarter_n
+  return(conversions_date_c_to[.(x)]$isoquarter_n)
 }
 
 #' @rdname date_to_isoquarter_n
 #' @export
 date_to_isoquarter_n.Date <- function(x = lubridate::today()) {
-  conversions_date_to[.(x)]$isoquarter_n
+  return(conversions_date_to[.(x)]$isoquarter_n)
 }
 
 #' Date to ISO quarter (character)
@@ -287,19 +287,19 @@ date_to_isoquarter_c <- function(x = lubridate::today()) {
 #' @rdname date_to_isoquarter_c
 #' @export
 date_to_isoquarter_c.default <- function(x) {
-  rep(NA_character_, length(x))
+  return(rep(NA_character_, length(x)))
 }
 
 #' @rdname date_to_isoquarter_c
 #' @export
 date_to_isoquarter_c.character <- function(x = lubridate::today()) {
-  conversions_date_c_to[.(x)]$isoquarter_c
+  return(conversions_date_c_to[.(x)]$isoquarter_c)
 }
 
 #' @rdname date_to_isoquarter_c
 #' @export
 date_to_isoquarter_c.Date <- function(x = lubridate::today()) {
-  conversions_date_to[.(x)]$isoquarter_c
+  return(conversions_date_to[.(x)]$isoquarter_c)
 }
 
 #' Date to ISO yearquarter (character)
@@ -330,19 +330,19 @@ date_to_isoyearquarter_c <- function(x = lubridate::today()) {
 #' @rdname date_to_isoyearquarter_c
 #' @export
 date_to_isoyearquarter_c.default <- function(x) {
-  rep(NA_character_, length(x))
+  return(rep(NA_character_, length(x)))
 }
 
 #' @rdname date_to_isoyearquarter_c
 #' @export
 date_to_isoyearquarter_c.character <- function(x = lubridate::today()) {
-  conversions_date_c_to[.(x)]$isoyearquarter_c
+  return(conversions_date_c_to[.(x)]$isoyearquarter_c)
 }
 
 #' @rdname date_to_isoyearquarter_c
 #' @export
 date_to_isoyearquarter_c.Date <- function(x = lubridate::today()) {
-  conversions_date_to[.(x)]$isoyearquarter_c
+  return(conversions_date_to[.(x)]$isoyearquarter_c)
 }
 
 #
@@ -375,13 +375,13 @@ isoyearweek_to_isoyear_n <- function(x) {
 #' @rdname isoyearweek_to_isoyear_n
 #' @export
 isoyearweek_to_isoyear_n.default <- function(x) {
-  rep(NA_integer_, length(x))
+  return(rep(NA_integer_, length(x)))
 }
 
 #' @rdname isoyearweek_to_isoyear_n
 #' @export
 isoyearweek_to_isoyear_n.character <- function(x) {
-  conversions_isoyearweek_to[.(x)]$isoyear_n
+  return(conversions_isoyearweek_to[.(x)]$isoyear_n)
 }
 
 #' ISO yearweek to ISO year (character)
@@ -411,13 +411,13 @@ isoyearweek_to_isoyear_c <- function(x) {
 #' @rdname isoyearweek_to_isoyear_c
 #' @export
 isoyearweek_to_isoyear_c.default <- function(x) {
-  rep(NA_character_, length(x))
+  return(rep(NA_character_, length(x)))
 }
 
 #' @rdname isoyearweek_to_isoyear_c
 #' @export
 isoyearweek_to_isoyear_c.character <- function(x) {
-  conversions_isoyearweek_to[.(x)]$isoyear_c
+  return(conversions_isoyearweek_to[.(x)]$isoyear_c)
 }
 
 #' ISO yearweek to ISO week (numeric)
@@ -445,13 +445,13 @@ isoyearweek_to_isoweek_n <- function(x) {
 #' @rdname isoyearweek_to_isoweek_n
 #' @export
 isoyearweek_to_isoweek_n.default <- function(x) {
-  rep(NA_integer_, length(x))
+  return(rep(NA_integer_, length(x)))
 }
 
 #' @rdname isoyearweek_to_isoweek_n
 #' @export
 isoyearweek_to_isoweek_n.character <- function(x) {
-  conversions_isoyearweek_to[.(x)]$isoweek_n
+  return(conversions_isoyearweek_to[.(x)]$isoweek_n)
 }
 
 #' ISO yearweek to ISO week (character)
@@ -481,13 +481,13 @@ isoyearweek_to_isoweek_c <- function(x) {
 #' @rdname isoyearweek_to_isoweek_c
 #' @export
 isoyearweek_to_isoweek_c.default <- function(x) {
-  rep(NA_character_, length(x))
+  return(rep(NA_character_, length(x)))
 }
 
 #' @rdname isoyearweek_to_isoweek_c
 #' @export
 isoyearweek_to_isoweek_c.character <- function(x) {
-  conversions_isoyearweek_to[.(x)]$isoweek_c
+  return(conversions_isoyearweek_to[.(x)]$isoweek_c)
 }
 
 #' ISO yearweek to ISO quarter (numeric)
@@ -520,13 +520,13 @@ isoyearweek_to_isoquarter_n <- function(x) {
 #' @rdname isoyearweek_to_isoquarter_n
 #' @export
 isoyearweek_to_isoquarter_n.default <- function(x) {
-  rep(NA_integer_, length(x))
+  return(rep(NA_integer_, length(x)))
 }
 
 #' @rdname isoyearweek_to_isoquarter_n
 #' @export
 isoyearweek_to_isoquarter_n.character <- function(x) {
-  conversions_isoyearweek_to[.(x)]$isoquarter_n
+  return(conversions_isoyearweek_to[.(x)]$isoquarter_n)
 }
 
 #' ISO yearweek to ISO quarter (character)
@@ -555,13 +555,13 @@ isoyearweek_to_isoquarter_c <- function(x) {
 #' @rdname isoyearweek_to_isoquarter_c
 #' @export
 isoyearweek_to_isoquarter_c.default <- function(x) {
-  rep(NA_character_, length(x))
+  return(rep(NA_character_, length(x)))
 }
 
 #' @rdname isoyearweek_to_isoquarter_c
 #' @export
 isoyearweek_to_isoquarter_c.character <- function(x) {
-  conversions_isoyearweek_to[.(x)]$isoquarter_c
+  return(conversions_isoyearweek_to[.(x)]$isoquarter_c)
 }
 
 #' ISO yearweek to ISO yearquarter (character)
@@ -590,13 +590,13 @@ isoyearweek_to_isoyearquarter_c <- function(x) {
 #' @rdname isoyearweek_to_isoyearquarter_c
 #' @export
 isoyearweek_to_isoyearquarter_c.default <- function(x) {
-  rep(NA_character_, length(x))
+  return(rep(NA_character_, length(x)))
 }
 
 #' @rdname isoyearweek_to_isoyearquarter_c
 #' @export
 isoyearweek_to_isoyearquarter_c.character <- function(x) {
-  conversions_isoyearweek_to[.(x)]$isoyearquarter_c
+  return(conversions_isoyearweek_to[.(x)]$isoyearquarter_c)
 }
 
 #
@@ -630,19 +630,19 @@ isoyear_to_last_isoyearweek_c <- function(x) {
 #' @rdname isoyear_to_last_isoyearweek_c
 #' @export
 isoyear_to_last_isoyearweek_c.default <- function(x) {
-  rep(NA_character_, length(x))
+  return(rep(NA_character_, length(x)))
 }
 
 #' @rdname isoyear_to_last_isoyearweek_c
 #' @export
 isoyear_to_last_isoyearweek_c.character <- function(x) {
-  conversions_isoyear_c_to[.(x)]$last_isoyearweek_c
+  return(conversions_isoyear_c_to[.(x)]$last_isoyearweek_c)
 }
 
 #' @rdname isoyear_to_last_isoyearweek_c
 #' @export
 isoyear_to_last_isoyearweek_c.numeric <- function(x) {
-  conversions_isoyear_n_to[.(x)]$last_isoyearweek_c
+  return(conversions_isoyear_n_to[.(x)]$last_isoyearweek_c)
 }
 
 #' ISO year to last ISO week (numeric)
@@ -672,19 +672,19 @@ isoyear_to_last_isoweek_n <- function(x) {
 #' @rdname isoyear_to_last_isoweek_n
 #' @export
 isoyear_to_last_isoweek_n.default <- function(x) {
-  rep(NA_integer_, length(x))
+  return(rep(NA_integer_, length(x)))
 }
 
 #' @rdname isoyear_to_last_isoweek_n
 #' @export
 isoyear_to_last_isoweek_n.character <- function(x) {
-  conversions_isoyear_c_to[.(x)]$last_isoweek_n
+  return(conversions_isoyear_c_to[.(x)]$last_isoweek_n)
 }
 
 #' @rdname isoyear_to_last_isoweek_n
 #' @export
 isoyear_to_last_isoweek_n.numeric <- function(x) {
-  conversions_isoyear_n_to[.(x)]$last_isoweek_n
+  return(conversions_isoyear_n_to[.(x)]$last_isoweek_n)
 }
 
 #' ISO year to last date (Sunday)
@@ -719,19 +719,19 @@ isoyear_to_last_date <- function(x) {
 #' @rdname isoyear_to_last_date
 #' @export
 isoyear_to_last_date.default <- function(x) {
-  rep(as.Date(NA), length(x))
+  return(rep(as.Date(NA), length(x)))
 }
 
 #' @rdname isoyear_to_last_date
 #' @export
 isoyear_to_last_date.character <- function(x) {
-  conversions_isoyear_c_to[.(x)]$last_date
+  return(conversions_isoyear_c_to[.(x)]$last_date)
 }
 
 #' @rdname isoyear_to_last_date
 #' @export
 isoyear_to_last_date.numeric <- function(x) {
-  conversions_isoyear_n_to[.(x)]$last_date
+  return(conversions_isoyear_n_to[.(x)]$last_date)
 }
 
 #' ISO yearweek to last date (Sunday)
@@ -761,13 +761,13 @@ isoyearweek_to_last_date <- function(x) {
 #' @rdname isoyearweek_to_last_date
 #' @export
 isoyearweek_to_last_date.default <- function(x) {
-  rep(as.Date(NA), length(x))
+  return(rep(as.Date(NA), length(x)))
 }
 
 #' @rdname isoyearweek_to_last_date
 #' @export
 isoyearweek_to_last_date.character <- function(x) {
-  conversions_isoyearweek_to[.(x)]$last_date
+  return(conversions_isoyearweek_to[.(x)]$last_date)
 }
 
 #' Season to last date (Sunday)
@@ -799,11 +799,11 @@ season_to_last_date <- function(x) {
 #' @rdname season_to_last_date
 #' @export
 season_to_last_date.default <- function(x) {
-  rep(as.Date(NA), length(x))
+  return(rep(as.Date(NA), length(x)))
 }
 
 #' @rdname season_to_last_date
 #' @export
 season_to_last_date.character <- function(x) {
-  conversions_season_to[.(x)]$last_date
+  return(conversions_season_to[.(x)]$last_date)
 }

@@ -1,3 +1,11 @@
+# Version 2026.11.27
+
+- Each function that the CI lint gate flagged now ends in an explicit
+  `return()`. No return value or visibility changes.
+- The internal `keep_sundays()` helpers use `seq_along()` and `seq_len()` in
+  place of `1:length()` and `1:.N`. An empty `dates` now returns a zero-length
+  factor. It stopped with a `data.table` error before.
+
 # Version 2026.8.22
 
 - `utils::globalVariables()` declared `%>%` and `:=` as well as `.`. Both are

@@ -28,19 +28,19 @@ isoweek_to_seasonweek_n <- function(x) {
 #' @rdname isoweek_to_seasonweek_n
 #' @export
 isoweek_to_seasonweek_n.default <- function(x) {
-  rep(NA_integer_, length(x))
+  return(rep(NA_integer_, length(x)))
 }
 
 #' @rdname isoweek_to_seasonweek_n
 #' @export
 isoweek_to_seasonweek_n.character <- function(x) {
-  conversions_isoweek_c_to[.(x)]$seasonweek_n
+  return(conversions_isoweek_c_to[.(x)]$seasonweek_n)
 }
 
 #' @rdname isoweek_to_seasonweek_n
 #' @export
 isoweek_to_seasonweek_n.numeric <- function(x) {
-  conversions_isoweek_n_to[.(x)]$seasonweek_n
+  return(conversions_isoweek_n_to[.(x)]$seasonweek_n)
 }
 
 #' ISO yearweek to season week (numeric)
@@ -63,7 +63,7 @@ isoweek_to_seasonweek_n.numeric <- function(x) {
 #' isoyearweek_to_seasonweek_n(c("2021-01", "2021-35"))
 #' @export
 isoyearweek_to_seasonweek_n <- function(x) {
-  isoweek_to_seasonweek_n(isoyearweek_to_isoweek_n(x))
+  return(isoweek_to_seasonweek_n(isoyearweek_to_isoweek_n(x)))
 }
 
 #' Season week to ISO week (character)
@@ -93,13 +93,13 @@ seasonweek_to_isoweek_c <- function(x) {
 #' @rdname seasonweek_to_isoweek_c
 #' @export
 seasonweek_to_isoweek_c.default <- function(x) {
-  rep(NA_character_, length(x))
+  return(rep(NA_character_, length(x)))
 }
 
 #' @rdname seasonweek_to_isoweek_c
 #' @export
 seasonweek_to_isoweek_c.numeric <- function(x) {
-  conversions_seasonweek_to[.(x)]$isoweek_c
+  return(conversions_seasonweek_to[.(x)]$isoweek_c)
 }
 
 #' Season week to ISO week (numeric)
@@ -129,13 +129,13 @@ seasonweek_to_isoweek_n <- function(x) {
 #' @rdname seasonweek_to_isoweek_n
 #' @export
 seasonweek_to_isoweek_n.default <- function(x) {
-  rep(NA_integer_, length(x))
+  return(rep(NA_integer_, length(x)))
 }
 
 #' @rdname seasonweek_to_isoweek_n
 #' @export
 seasonweek_to_isoweek_n.numeric <- function(x) {
-  conversions_seasonweek_to[.(x)]$isoweek_n
+  return(conversions_seasonweek_to[.(x)]$isoweek_n)
 }
 
 #' ISO yearweek to season (character)
@@ -167,13 +167,13 @@ isoyearweek_to_season_c <- function(x) {
 #' @rdname isoyearweek_to_season_c
 #' @export
 isoyearweek_to_season_c.default <- function(x) {
-  rep(NA_integer_, length(x))
+  return(rep(NA_integer_, length(x)))
 }
 
 #' @rdname isoyearweek_to_season_c
 #' @export
 isoyearweek_to_season_c.character <- function(x) {
-  conversions_isoyearweek_to[.(x)]$season_c
+  return(conversions_isoyearweek_to[.(x)]$season_c)
 }
 
 #' Date to season (character)
@@ -198,7 +198,7 @@ isoyearweek_to_season_c.character <- function(x) {
 #' date_to_season_c(as.Date("2021-09-01"))
 #' @export
 date_to_season_c <- function(x) {
-  isoyearweek_to_season_c(date_to_isoyearweek_c(x))
+  return(isoyearweek_to_season_c(date_to_isoyearweek_c(x)))
 }
 
 #' Date to season week (numeric)
@@ -223,5 +223,5 @@ date_to_season_c <- function(x) {
 #' date_to_seasonweek_n(as.Date("2021-09-01"))
 #' @export
 date_to_seasonweek_n <- function(x) {
-  isoyearweek_to_seasonweek_n(date_to_isoyearweek_c(x))
+  return(isoyearweek_to_seasonweek_n(date_to_isoyearweek_c(x)))
 }

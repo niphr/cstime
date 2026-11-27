@@ -25,11 +25,11 @@ keep_sundays_and_latest_date_internal <- function(dates,
 
   values <- data.table::data.table(
     date = dates,
-    order = 1:length(dates),
+    order = seq_along(dates),
     isoyearweek = date_to_isoyearweek_c(dates)
   )
   data.table::setorder(values, -date)
-  values[, n := 1:.N, by = .(isoyearweek)]
+  values[, n := seq_len(.N), by = .(isoyearweek)]
   data.table::setorder(values, date)
   values[, time_description := as.character(date)]
   if (keep_latest_date) {
