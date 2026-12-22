@@ -24,7 +24,7 @@ knitr::opts_chunk$set(
 - ISO year, ISO week, ISO yearweek.
 - Season week.
 
-`cstime` is part of the [csverse](https://niphr.github.io/packages.html) package suite.
+`cstime` is part of the [csverse](https://niphr.github.io/) package suite.
 
 ```{r setup}
 library(cstime)

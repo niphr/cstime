@@ -1,6 +1,6 @@
 Package: cstime
 Title: Date and Time Functions for Public Health Purposes
-Version: 2026.11.27
+Version: 2026.12.22
 Authors@R:
     c(
       person(
