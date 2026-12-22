@@ -10,7 +10,7 @@ ISO week is 53, the corresponding season week is 18.5.
 
 ``` r
 library(cstime)
-#> cstime 2026.11.27
+#> cstime 2026.12.22
 #> https://niphr.github.io/cstime/
 library(data.table)
 #> 

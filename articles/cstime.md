@@ -7,12 +7,12 @@ surveillance. Its main purpose is consistent conversion between:
 - ISO year, ISO week, ISO yearweek.
 - Season week.
 
-`cstime` is part of the [csverse](https://niphr.github.io/packages.html)
-package suite.
+`cstime` is part of the [csverse](https://niphr.github.io/) package
+suite.
 
 ``` r
 library(cstime)
-#> cstime 2026.11.27
+#> cstime 2026.12.22
 #> https://niphr.github.io/cstime/
 ```
 

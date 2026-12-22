@@ -1,5 +1,10 @@
 # Changelog
 
+## Version 2026.12.22
+
+- Fixed a dead link in
+  [`vignette("cstime")`](https://niphr.github.io/cstime/articles/cstime.md).
+
 ## Version 2026.11.27
 
 - Each function that the CI lint gate flagged now ends in an explicit
